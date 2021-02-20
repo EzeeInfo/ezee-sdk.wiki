@@ -1,6 +1,12 @@
+
+# User Credentials login
+http://{{env-name}}/busservices/auth/getAuthToken?namespaceCode=bits&username=xxxxxx&password=xxxxxxxxx&devicemedium=WEB&authenticationTypeCode=BITSUP
+
 # Guest AuthToken - POST
-http:/{{env-name}}/busservices/{{auth-token}}/auth/getGuestAuthToken
-    `{"namespaceCode":"demobo","devicemedium":"WEB"}`
+http:/{{env-name}}/busservices/{{auth-token}}/auth/getGuestAuthToken?namespaceCode=vkvtravels&devicemedium=MOB
+
+# Logout
+http://{{env-name}}/busservices/{{auth-token}}/user/logout
 
 # Session Verify
 http:/{{env-name}}/busservices/{{authtoken}}/verify
@@ -13,6 +19,13 @@ http:/{{env-name}}/busservices/{{auth-token}}/commerce/route
 
 # User Profile
 http:/{{env-name}}/busservices/{{auth-token}}/user/profile
+
+# Generate OTP for customer Login/Register
+http:/{{env-name}}/busservices/auth/{{auth-token}}/customer/9042395645/otp/generate
+
+# Validate Customer mobile number and OTP
+
+# Update Registered User Profile
 
 # Search Result
 http:/{{env-name}}/busservices/{{auth-token}}/commerce/search/STF17D51/STF17D52/2021-02-20
@@ -50,3 +63,38 @@ http://{{env-name}}/busservices/auth/{{auth-token}}/customer/9940379373/validate
 
 # User Booked Ticket History
 http://{{env-name}}/busservices/{{auth-token}}/report/dynamic/map/RQF73LD14
+
+# Update Ticket Mobile number
+  http://{{env-name}}/busservices/{{auth-token}}/commerce/edit/AXPL2L438A276/mobile/update
+`{"ticketCode":"AXPL2L438A276","oldMobileNumber":"9940379373","newMobileNumber":"9940379373","emailId":"javakarsoft@gmail.com"}`
+
+# Update/Edit boarding Point
+/{authtoken}/commerce/edit/{ticketCode}/boardingPoint/update
+`{"ticketCode":"AXPL2L438A276","oldBoardingPointCode":"STP1B85223C","newBoardingPointCode":"STP1B85223CB","emailId":"javakarsoft@gmail.com"}`
+
+# Ticket Reschedule
+##Transfer Terms
+http://{{env-name}}/busservices/{{auth-token}}/commerce/ticket/{ticketCode}/transfer/terms
+
+## Confirm Schedule
+
+# Ticket Cancel
+## isCancel
+## Confirm Cancel
+
+# Trip Cancellation Terms
+http://{{env-name}}/busservices/{{auth-token}}/commerce/terms/{tripCode}/{fromStationCode}/{toStationCode}/{travelDate}
+
+# Terms
+http://{{env-name}}/busservices/{{auth-token}}/commerce/terms
+
+# Schedule Gallery Image
+http://{{env-name}}/busservices/{{auth-token}}/commerce/gallery/{tripCode}/image
+
+# Validate Coupon
+http://{{env-name}}/busservices/{{auth-token}}/commerce/addonsV3/discount/{couponCode}
+
+
+# Wallet
+
+
