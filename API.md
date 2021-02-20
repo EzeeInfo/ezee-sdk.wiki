@@ -2,6 +2,9 @@
 http:/{{env-name}}/busservices/{{auth-token}}/auth/getGuestAuthToken
     `{"namespaceCode":"demobo","devicemedium":"WEB"}`
 
+# Session Verify
+http:/{{env-name}}/busservices/{{authtoken}}/verify
+
 # Station
 http:/{{env-name}}/busservices/{{auth-token}}/commerce/station
 
@@ -27,7 +30,7 @@ http://{{env-name}}/busservices/{{auth-token}}/commerce/ticket/blockingV3
 
 Response : `{"status":1,"datetime":"2021-02-21 04:38:10","data":{"code":"AXPL2L438A276","phoneBookingFlag":false,"paymentRequestUrl":"https:/secure.payu.in/_payment","transactionCode":"AXPL2L438A276","gatewayInputDetails":{"amount":"788","firstname":"Guest","udf5":"r2bits","udf3":"WEB","surl":"https:/www.asianxpress.in/busservices/commerce/payment/response?eTransactionCode=AXPL2L438A276","udf4":"Onward Trip","udf1":"Chennai - Bangalore 2021-02-25 12:30:00","udf2":"asianxpress","phone":"9940379373","furl":"https:/www.asianxpress.in/busservices/commerce/payment/response?eTransactionCode=AXPL2L438A276","action":"https:/secure.payu.in/_payment","productinfo":"Ticket","key":"IsMRM4","email":"javakarsoft@gmail.com","hash":"de32790ed9960233085b4a0487b07bb63f8f3b2695c65a7e4dd438aca9f31f84b4360e25857f00a3c34b16ddad99e2144e75492c33fd370f67986fe37c388ef4","txnid":"AXPL2L438A276"},"currentBalance":0,"paymentGatewayProcessFlag":true}}`
 
-# Organization/Branch Details - GET
+# Organization/Branch Details
 http://{{env-name}}/busservices/{{auth-token}}/commerce/organization
 
 # Confirm Ticket
@@ -42,3 +45,8 @@ http://{{env-name}}/busservices/{{auth-token}}/commerce/ticket/AXPL2L438A276/not
 # Tracking - Trip Info
 http://{{env-name}}/busservices/{{auth-token}}/trip/info/{{tripCode}}
 
+# User Session Restore - POST
+http://{{env-name}}/busservices/auth/{{auth-token}}/customer/9940379373/validate/sessiontoken/WEBL2L451N280
+
+# User Booked Ticket History
+http://{{env-name}}/busservices/{{auth-token}}/report/dynamic/map/RQF73LD14
