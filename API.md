@@ -1,20 +1,20 @@
-#Guest AuthToken - POST
+# Guest AuthToken - POST
 http:/{{env-name}}/busservices/{{auth-token}}/auth/getGuestAuthToken
     `{"namespaceCode":"demobo","devicemedium":"WEB"}`
 
-#Station
+# Station
 http:/{{env-name}}/busservices/{{auth-token}}/commerce/station
 
-#Route
+# Route
 http:/{{env-name}}/busservices/{{auth-token}}/commerce/route
 
-#User Profile
+# User Profile
 http:/{{env-name}}/busservices/{{auth-token}}/user/profile
 
-#Search Result
+# Search Result
 http:/{{env-name}}/busservices/{{auth-token}}/commerce/search/STF17D51/STF17D52/2021-02-20
 
-#Passenger Details Pre-Fill
+# Passenger Details Pre-Fill
 http://{{env-name}}/busservices/{{auth-token}}/commerce/passengerdetails?mobileNumber=9940379373&seatCount=1
 
 # Active Payment Gateway
